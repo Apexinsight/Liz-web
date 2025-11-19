@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Gallery | Liz Wakesho Mwashori</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <style>
+        /* Collage specific styles */
+        .collage-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .collage-grid {
+            display: grid;
+            /* Responsive grid that fits as many 250px columns as possible */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            grid-auto-rows: 250px; /* Standard row height */
+            gap: 15px;
+        }
+
+        .collage-item {
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .collage-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .collage-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures image covers the item space without distortion */
+            display: block;
+            transition: opacity 0.3s;
+        }
+
+        .collage-item:hover img {
+            opacity: 0.9;
+        }
+
+        /* --- Custom Spans for Masonry/Dynamic Look --- */
+        /* Span 2 columns */
+        .collage-item:nth-child(4n + 1) { 
+            grid-column: span 2;
+        }
+        
+        /* Span 2 rows (taller image) */
+        .collage-item:nth-child(5n + 2) { 
+            grid-row: span 2;
+        }
+
+        /* Span 2 columns and 2 rows (largest image) */
+        .collage-item:nth-child(7n) { 
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        /* Mobile adjustments: make all items 1 column wide */
+        @media (max-width: 600px) {
+            .collage-grid {
+                grid-auto-rows: 200px;
+            }
+            .collage-item {
+                grid-column: span 1 !important;
+                grid-row: span 1 !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Replicating the existing navigation bar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Liz Wakesho</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="page">
+        <h1>Photo Gallery & Impact Visuals</h1>
+        <p>A collection of my moments.</p>
+
+        <div class="collage-container">
+            <div class="collage-grid">
+
+                <!-- 1. Large Crown Image (Spans 2 columns) -->
+                <div class="collage-item">
+                    <img src="images/picture14.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+
+                <!-- 2. Tall Prison Welfare Image (Spans 2 rows) -->
+                <div class="collage-item">
+                    <img src="images/picture11.png" alt="Donation drive at a correctional facility.">
+                </div>
+
+                <!-- 3. Standard Tree Planting Image -->
+                <div class="collage-item">
+                    <img src="images/picture12.png" alt="Environmental stewardship activity.">
+                </div>
+
+                <!-- 4. Standard Speaking Engagement Image -->
+                <div class="collage-item">
+                    <img src="images/picture13.png" alt="Public speaking event for youth.">
+                </div>
+
+                <!-- 5. Standard Maritime Advocacy Image -->
+                <div class="collage-item">
+                    <img src="images/picture15.png" alt="Advocacy for the blue economy.">
+                </div>
+
+                <!-- 6. Standard Counseling Image -->
+                <div class="collage-item">
+                    <img src="images/picture16.png" alt="Counseling session for Wakesho Initiative.">
+                </div>
+
+                <!-- 7. Largest Image: Pageant + Advocacy (Spans 2 columns & 2 rows) -->
+                <div class="collage-item">
+                    <img src="images/picture17.png" alt="Collage of various impactful moments.">
+                </div>
+
+                <!-- 8. Standard Child Welfare Image -->
+                <div class="collage-item">
+                    <img src="images/picture18.png" alt="Charity support for children's home.">
+                </div>
+
+                <!-- 9. Standard Group Photo Image -->
+                <div class="collage-item">
+                    <img src="images/picture19.png" alt="Team photo with supporters.">
+                </div>
+
+                <div class="collage-item">
+                    <img src="images/picture20.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+
+                <div class="collage-item">
+                    <img src="images/picture21.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+
+                <div class="collage-item">
+                    <img src="images/picture22.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+                <div class="collage-item">
+                    <img src="images/picture23.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+                <div class="collage-item">
+                    <img src="images/picture24.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+                <div class="collage-item">
+                    <img src="images/picture25.png" alt="Liz Wakesho winning Miss County Kenya.">
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

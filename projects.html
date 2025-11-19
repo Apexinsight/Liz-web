@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Liz Wakesho Mwashori</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+    <style>
+        /* Container for the projects content */
+        .projects-content {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Grid for project cards */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* Individual project card styling */
+        .project-card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 350px;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* New image styling */
+        .project-card img {
+            width: 100%; /* Image takes full width of the card */
+            max-height: 150px; /* Limit image height */
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-card h2 {
+            color: #004d40; /* Dark green title */
+            font-size: 1.5em;
+            margin-top: 0;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+        }
+
+        .project-card .impact-points {
+            list-style-type: '🌱 '; /* Use a simple custom bullet point */
+            padding-left: 20px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        .project-card .impact-points li {
+            font-size: 0.9em;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .project-card .card-footer {
+            margin-top: auto; /* Push footer to the bottom */
+            padding-top: 15px;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        .project-card .focus-tag {
+            display: inline-block;
+            background-color: #1a7d65; /* Accent green for tag */
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+        
+        /* Mobile adjustments */
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            .project-card {
+                min-height: auto; /* Allow height to collapse on mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Liz Wakesho</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a class="active" href="projects.html">Projects</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="photo collage.html">Photos</a></li>
+    </ul>
+  </nav>
+
+  <section class="page">
+    <h1>Key Initiatives & Projects</h1>
+    <p>Using my platform to drive measurable impact in community welfare, mental health, and youth development.</p>
+
+    <div class="projects-content">
+        <div class="projects-grid">
+
+            <!-- Project 1: The Wakesho Initiative (Mental Health) -->
+            <div class="project-card">
+                <img  src="images/picture16.png" alt="Mental Health Support Image">
+                <div>
+                    <h2>The Wakesho Initiative</h2>
+                    <p>A dedicated project focused on transforming lives through targeted mental health support, especially for incarcerated individuals.</p>
+                    <ul class="impact-points">
+                        <li>Mental Health Counseling for prison inmates (Wundanyi Women's Prison).</li>
+                        <li>Organized Miss Taita Taveta Prisons Pageant for empowerment.</li>
+                        <li>Provided Post-Release Community Reintegration support.</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <span class="focus-tag">Mental Health | Prison Reform</span>
+                </div>
+            </div>
+
+            <!-- Project 2: Prison Welfare and Donations -->
+            <div class="project-card">
+                <img src="images/picture22.png" alt="Prison Welfare and Donations Image">
+                <div>
+                    <h2>Prison Welfare Drives</h2>
+                    <p>Coordinated and delivered substantial material aid to improve the living conditions and dignity of inmates at major facilities.</p>
+                    <ul class="impact-points">
+                        <li>Delivered 500 Blankets and 87 Mattresses to Manyani Maximum Prison.</li>
+                        <li>Provided 2,000 essential Toiletries and hygiene supplies.</li>
+                        <li>Organized Food Distribution drives, bringing community support.</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <span class="focus-tag">Community Aid | Logistics</span>
+                </div>
+            </div>
+
+            <!-- Project 3: Environmental Stewardship -->
+            <div class="project-card">
+                <img src="images/picture23.png" alt="Environmental Stewardship Image">
+                <div>
+                    <h2>Environmental Stewardship</h2>
+                    <p>Leading conservation efforts across Kenya, aligning local action with global goals (SDG 15: Life on Land).</p>
+                    <ul class="impact-points">
+                        <li>Participated in National Tree Planting Day at Bomas of Kenya.</li>
+                        <li>Led tree planting initiatives at Manyani Maximum Prison.</li>
+                        <li>Collaborated with the Taita Taveta Deputy Governor on regional campaigns.</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <span class="focus-tag">Climate Action | SDG 15</span>
+                </div>
+            </div>
+            
+            <!-- Project 4: Youth Maritime Advocacy -->
+            <div class="project-card">
+                <img src="images/picture18.png" alt="Youth Maritime Advocacy Image">
+                <div>
+                    <h2>Youth Maritime Advocacy</h2>
+                    <p>Serving as a Youth Brand Ambassador to promote career paths and opportunities in Kenya's blue economy.</p>
+                    <ul class="impact-points">
+                        <li>Promoted the Mombasa Youth Dialogue on Maritime and Shipping.</li>
+                        <li>Connected youth with job opportunities in the maritime sector.</li>
+                        <li>Represented the Ministry of Shipping and Maritime Affairs.</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <span class="focus-tag">Youth Empowerment | Shipping</span>
+                </div>
+            </div>
+
+            <!-- Project 5: Public Health and Support -->
+            <div class="project-card">
+               <img src="images/picture20.png" alt="Public Health and Child Welfare Image">
+                <div>
+                    <h2>Public Health & Child Welfare</h2>
+                    <p>Engaging in high-impact collaborations to promote health awareness and essential support for vulnerable populations.</p>
+                    <ul class="impact-points">
+                        <li>Partnered with the CS Ministry of Health for Cancer Awareness campaigns.</li>
+                        <li>Supported NRG Radio's "Give and Grow" initiative for children's homes.</li>
+                        <li>Provided large quantities of essential items (rice, oil, salt, beverages) to children's homes.</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <span class="focus-tag">Health | Community Welfare</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+  </section>
+
+</body>
+</html>

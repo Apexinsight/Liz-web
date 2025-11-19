@@ -1,0 +1,143 @@
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Liz Wakesho Mwashori</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+    <style>
+        /* General page styles */
+        .contact-container {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #fff; /* White background */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Form styling */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #004d40;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1em;
+            width: 100%;
+            box-sizing: border-box; /* Ensures padding doesn't increase total width */
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus {
+            border-color: #1a7d65;
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button[type="submit"] {
+            margin-top: 25px;
+            padding: 12px 20px;
+            background-color: #004d40; /* Dark green primary color */
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #00332c; /* Slightly darker green on hover */
+        }
+
+        /* Additional contact info section */
+        .contact-info {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px dashed #e0e0e0;
+            text-align: center;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+        
+        .contact-info a {
+            color: #1a7d65;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Liz Wakesho</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="photo collage.html">Photos</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="page">
+    <h1>Get in Touch</h1>
+    <p>I'd love to hear from you regarding collaborations, partnerships, or speaking opportunities.</p>
+
+    <div class="contact-container">
+        <form action="#" method="POST">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="" required>
+            
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Type your detailed message here..." rows="6" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+            <h2>Direct Contact Information</h2>
+            <p><strong>Email:</strong> <a href="mailto:misscountykenya1@gmail.com">Lizwakesho4@gmail.com</a></p>
+            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/lizwakesho_" target="_blank">@liz_wakesho_</a></p>
+            <p><strong>phone:</strong> +254 712 345 678</p>
+        <div>
+    </div>
+  </section>
+
+</body>
+</html>
